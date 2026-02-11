@@ -33,6 +33,14 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# publish snapshots (local dev)
+/releases
+
+# test reports
+/a11y-reports
+/playwright-report
+/test-results
+
 # vercel
 .vercel
 
