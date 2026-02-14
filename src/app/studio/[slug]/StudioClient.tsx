@@ -14,7 +14,7 @@ import {
   loadDraftFromStorage,
 } from "@/store/draftPageSlice";
 import { selectSection, setPreviewMode } from "@/store/uiSlice";
-import { publishDraft } from "@/store/publishSlice";
+import { publishDraft, loadVersions } from "@/store/publishSlice";
 import StoreProvider from "@/store/StoreProvider";
 import PageRenderer from "@/components/PageRenderer";
 import SectionEditor from "@/components/studio/SectionEditor";
@@ -54,6 +54,21 @@ function StudioInner({ initialPage }: { initialPage: Page }) {
       dispatch(setPage(initialPage));
     }
   }, [dispatch, initialPage]);
+
+  useEffect(() => { 
+    async function fetchVersions() { 
+      try { 
+        const res = await fetch(`/api/publish?slug=${initialPage.slug}`); 
+        if (res.ok) { 
+          const data = await res.json(); 
+          if (data.versions?.length > 0) { 
+            dispatch(loadVersions(data.versions)); 
+          } 
+        } 
+      } catch { 
+        // silently ignore — versions just won't show 
+        } } 
+  fetchVersions(); }, [dispatch, initialPage.slug]);
 
   // Auto-save draft to localStorage
   useEffect(() => {
