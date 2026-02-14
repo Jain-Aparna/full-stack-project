@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "snapshot": {
+    "pageId": "demo-page-1",
+    "slug": "demo",
+    "title": "Demo Landing Page",
+    "sections": [
+      {
+        "id": "s1",
+        "type": "hero",
+        "props": {
+          "heading": "Welcome to Page Studio",
+          "subheading": "Build, edit, and publish landing pages with a schema-driven approach.",
+          "ctaText": "Get Started",
+          "ctaUrl": "#features"
+        }
+      },
+      {
+        "id": "s2",
+        "type": "featureGrid",
+        "props": {
+          "heading": "Features",
+          "features": [
+            {
+              "title": "Schema Driven",
+              "description": "Zod-validated schemas ensure type safety from CMS to render.",
+              "icon": "🔒"
+            },
+            {
+              "title": "Visual Editor",
+              "description": "Edit sections in a WYSIWYG-lite studio with live preview.",
+              "icon": "✏️"
+            },
+            {
+              "title": "Versioned Publish",
+              "description": "SemVer releases with immutable snapshots and changelogs.",
+              "icon": "📦"
+            },
+            {
+              "title": "Role-Based Access",
+              "description": "Viewers, editors, and publishers with server-enforced RBAC.",
+              "icon": "🛡️"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "type": "testimonial",
+        "props": {
+          "quote": "Page Studio transformed our landing page workflow. We ship pages 3x faster now.",
+          "author": "Jane Doe",
+          "role": "Head of Marketing"
+        }
+      },
+      {
+        "id": "s4",
+        "type": "cta",
+        "props": {
+          "heading": "Ready to get started?",
+          "description": "Create your first landing page in minutes with our intuitive studio.",
+          "buttonText": "Open Studio",
+          "buttonUrl": "/studio/demo",
+          "variant": "primary"
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-02-11T15:45:17.163Z",
+  "changelog": "Initial release"
+}

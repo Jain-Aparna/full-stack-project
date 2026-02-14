@@ -1,0 +1,33 @@
+{
+  "version": "2.1.0",
+  "snapshot": {
+    "pageId": "Get Started",
+    "slug": "/",
+    "sections": [
+      {
+        "id": "86aaa8b3-99cb-49b4-b851-51372ad34078",
+        "type": "hero",
+        "props": {
+          "heading": "New Hero Section",
+          "subheading": "Edit this section"
+        }
+      },
+      {
+        "id": "6c688df7-3016-4ba7-8b9c-2d8699b1833e",
+        "type": "featureGrid",
+        "props": {
+          "heading": "Features",
+          "features": [
+            {
+              "title": "Feature 1",
+              "description": "Description"
+            }
+          ]
+        }
+      }
+    ],
+    "title": "Demo"
+  },
+  "timestamp": "2026-02-14T02:39:18.531Z",
+  "changelog": "Added section: featureGrid (6c688df7-3016-4ba7-8b9c-2d8699b1833e)"
+}

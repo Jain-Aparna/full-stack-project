@@ -1,0 +1,42 @@
+{
+  "version": "2.2.0",
+  "snapshot": {
+    "pageId": "Get Started",
+    "slug": "/",
+    "sections": [
+      {
+        "id": "86aaa8b3-99cb-49b4-b851-51372ad34078",
+        "type": "hero",
+        "props": {
+          "heading": "New Hero Section",
+          "subheading": "Edit this section"
+        }
+      },
+      {
+        "id": "6c688df7-3016-4ba7-8b9c-2d8699b1833e",
+        "type": "featureGrid",
+        "props": {
+          "heading": "Features",
+          "features": [
+            {
+              "title": "Feature 1",
+              "description": "Description"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dce4b294-0027-43c7-99ff-335495ad1b15",
+        "type": "cta",
+        "props": {
+          "heading": "Call to Action",
+          "buttonText": "Click Here",
+          "buttonUrl": "https://example.com"
+        }
+      }
+    ],
+    "title": "Demo"
+  },
+  "timestamp": "2026-02-14T03:10:14.013Z",
+  "changelog": "new section added"
+}

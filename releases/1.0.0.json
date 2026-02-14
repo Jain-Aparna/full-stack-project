@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "snapshot": {
+    "pageId": "home",
+    "slug": "/",
+    "title": "Home",
+    "sections": [
+      {
+        "id": "5vtPDCfXrjyLU0EmqGt9lH",
+        "type": "featureGrid",
+        "props": {
+          "heading": "Features",
+          "features": [
+            {
+              "title": "Fast",
+              "description": "Super fast performance",
+              "icon": ""
+            },
+            {
+              "title": "Secure",
+              "description": "Top-level security",
+              "icon": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "27ADUTROrP1VfvGraoIhAY",
+        "type": "hero",
+        "props": {
+          "heading": "Welcome to my website",
+          "subheading": "We build amazing apps",
+          "ctaText": "Get Started",
+          "ctaUrl": ""
+        }
+      },
+      {
+        "id": "a986e81b-213e-4254-a746-cf64881e75a6",
+        "type": "hero",
+        "props": {
+          "heading": "New Hero Section",
+          "subheading": "Edit this section"
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-02-11T17:04:14.307Z",
+  "changelog": "Initial release"
+}

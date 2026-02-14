@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "snapshot": {
+    "pageId": "Get Started",
+    "slug": "/",
+    "sections": [
+      {
+        "id": "86aaa8b3-99cb-49b4-b851-51372ad34078",
+        "type": "hero",
+        "props": {
+          "heading": "New Hero Section",
+          "subheading": "Edit this section"
+        }
+      }
+    ],
+    "title": "Demo"
+  },
+  "timestamp": "2026-02-14T02:37:45.947Z",
+  "changelog": "added new section"
+}

@@ -148,7 +148,7 @@ function StudioInner({ initialPage }: { initialPage: Page }) {
           <h1 className="text-lg font-bold">Page Studio</h1>
           <Separator orientation="vertical" className="h-6" />
           <Input
-            value={page.title}
+            value={page.title ?? ""}
             onChange={(e) => dispatch(updateTitle(e.target.value))}
             className="max-w-xs text-sm font-medium"
             aria-label="Page title"
